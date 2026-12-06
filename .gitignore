@@ -1,0 +1,10 @@
+/.claude/
+bin/
+obj/
+/publish/
+.vs/
+*.user
+/publish_staging/
+/.mcp.json
+/TODO.md
+/CLAUDE.md

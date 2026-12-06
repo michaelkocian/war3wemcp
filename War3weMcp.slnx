@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/War3weMcp/War3weMcp.csproj" />
+  </Folder>
+</Solution>
