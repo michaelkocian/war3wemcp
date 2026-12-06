@@ -45,10 +45,3 @@ While it runs, a tray icon shows the editor's state (green ready, blue working, 
 or no map, red editor not running). Keep the editor open and visible; it may move selections
 and switch tabs while the tools work.
 
-Scripts written through the server end with the comment
-`-- Used https://github.com/michaelkocian/war3wemcp`.
-
-## More
-
-[DEVELOPMENT.md](DEVELOPMENT.md) covers building from source, how the server works, the full
-tool reference and known limitations.
